@@ -636,9 +636,9 @@ home_body = ribbon("sterlingpumpsystems.com") + mast("Home") + """
 
 <div class="proof"><div class="rail">
   <div class="pstat"><b>100%</b><span>Positive feedback across 858 ratings</span></div>
-  <div class="pstat"><b>" + str(len(UNITS)) + "</b><span>Units in the catalog</span></div>
+  <div class="pstat"><b>""" + str(len(UNITS)) + """</b><span>Units in the catalog</span></div>
   <div class="pstat"><b>2014</b><span>Selling industrial pumps online since</span></div>
-  <div class="pstat"><b>" + str(len(BRANDS)) + "</b><span>Brands carried across the catalog</span></div>
+  <div class="pstat"><b>""" + str(len(BRANDS)) + """</b><span>Brands carried across the catalog</span></div>
 </div></div>
 
 <section class="sec"><div class="rail">
@@ -1136,9 +1136,9 @@ page("who-we-are", "Who We Are", "Who We Are | Sterling Pump Systems", "Who we a
 </div>
 <div class="proof" style="margin-top:40px;border:1px solid var(--line)"><div class="rail">
   <div class="pstat"><b>100%</b><span>Positive feedback across 858 ratings</span></div>
-  <div class="pstat"><b>" + str(len(UNITS)) + "</b><span>Units in the catalog</span></div>
+  <div class="pstat"><b>""" + str(len(UNITS)) + """</b><span>Units in the catalog</span></div>
   <div class="pstat"><b>2014</b><span>Selling industrial pumps online since</span></div>
-  <div class="pstat"><b>" + str(len(BRANDS)) + "</b><span>Brands carried across the catalog</span></div>
+  <div class="pstat"><b>""" + str(len(BRANDS)) + """</b><span>Brands carried across the catalog</span></div>
 </div></div>""",
      "Sterling Pump Systems, an industrial vacuum pump system supplier in Highland, "
      "Michigan, serving chemical processing, woodworking and food production.")

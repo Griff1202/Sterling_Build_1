@@ -17,6 +17,20 @@ def add(sev, item, detail=""):
     R[sev].append((item, detail))
 
 
+
+# Unevaluated template artifacts. Python source has leaked into rendered pages
+# twice now: the footer printed {owner}/{em}/{p1} on all 117 pages, and the
+# proof bar printed " + str(len(UNITS)) + ". Neither is a broken link nor an
+# SEO gap, so nothing else in this audit catches it. These must never survive
+# into output.
+LEAKS = [
+    (r'\+ str\(',  'unevaluated concatenation'),
+    (r'str\(len\(', 'unevaluated Python expression'),
+    (r'\{(?:owner|em|p1|p2|eq|note|headline|qty|desc|title|cat|brand)\}',
+     'unsubstituted format placeholder'),
+    (r'%\((?:owner|em|p1|p2)\)s', 'unsubstituted percent placeholder'),
+]
+
 titles, descs, h1s = Counter(), Counter(), {}
 broken, imgs_noalt, longtitle, nodesc, multi_h1, no_h1 = [], [], [], [], [], []
 total_bytes = 0
@@ -24,6 +38,14 @@ total_bytes = 0
 for f in pages:
     s = open(os.path.join(SITE, f)).read()
     total_bytes += len(s)
+
+    # scripts legitimately contain braces and code; only check rendered markup
+    visible = re.sub(r'<script[^>]*>.*?</script>', '', s, flags=re.S | re.I)
+    for pat, label in LEAKS:
+        m = re.search(pat, visible)
+        if m:
+            add("BLOCKER", "template artifact in output",
+                "%s: %r in %s" % (label, m.group(0)[:40], f))
 
     # links
     for ref in re.findall(r'(?:href|src)="([^"#:]+)"', s):
