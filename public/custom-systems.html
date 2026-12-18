@@ -1,0 +1,462 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Custom Systems | Sterling Pump Systems</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap"><meta name="description" content="Custom-engineered and packaged vacuum systems built to specification by Sterling Pump Systems, Highland, Michigan."><link rel="canonical" href="https://www.sterlingpumpsystems.com/custom-systems.html"><meta property="og:type" content="website"><meta property="og:site_name" content="Sterling Pump Systems"><meta property="og:title" content="Custom Systems | Sterling Pump Systems"><meta property="og:description" content="Custom-engineered and packaged vacuum systems built to specification by Sterling Pump Systems, Highland, Michigan."><meta property="og:url" content="https://www.sterlingpumpsystems.com/custom-systems.html"><meta property="og:image" content="https://www.sterlingpumpsystems.com/img/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Custom Systems | Sterling Pump Systems"><meta name="twitter:description" content="Custom-engineered and packaged vacuum systems built to specification by Sterling Pump Systems, Highland, Michigan."><meta name="twitter:image" content="https://www.sterlingpumpsystems.com/img/share.jpg"><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="icon" href="favicon.ico" sizes="32x32"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta name="theme-color" content="#121619"><meta name="author" content="Sterling Pump Parts and Services"><style>
+/* Graphite ground, 1140px rail, monospace only on machine data,
+   one steel blue for state and primary action. */
+:root{
+  --ground:#121619; --panel:#1a2026; --panel-2:#212931; --raise:#283139;
+  --line:#2d3841; --line-2:#3b4954;
+  --fg:#e8edf1; --fg-2:#aab6c0; --fg-3:#7c8a95;
+  --accent:#5aa2d6; --accent-dim:#2b4f69; --accent-deep:#3d7ea8;
+  --ok:#51b47a; --sold:#6f7d88;
+  --display:'Archivo',"Helvetica Neue",Arial,sans-serif;
+  --mono:'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+/* .card sets display:flex, which outranks the UA stylesheet's [hidden]{display:none}.
+   Without this the filter sets .hidden on a card and nothing visibly happens. */
+[hidden]{display:none!important}
+body{margin:0;background:var(--ground);color:var(--fg);
+  font-family:var(--display);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+img{max-width:100%}
+a{color:inherit}
+h1,h2,h3{text-wrap:balance;margin:0;line-height:1.1;font-weight:800;letter-spacing:-.015em}
+p{margin:0}
+.rail{width:100%;max-width:1140px;margin:0 auto;padding-inline:20px}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:20px;top:8px;position:fixed;z-index:99;background:var(--accent);
+  color:#07121a;padding:10px 16px;border-radius:2px}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
+  outline:2px solid var(--accent);outline-offset:2px}
+
+.ribbon{background:var(--accent-dim);color:#dcecf7;font-family:var(--mono);
+  font-size:11.5px;letter-spacing:.03em;padding:7px 0}
+.ribbon .rail{display:flex;gap:14px;flex-wrap:wrap;align-items:center;
+  justify-content:space-between}
+.ribbon b{color:#fff;font-weight:600}
+
+.mast{border-bottom:1px solid var(--line);background:var(--ground);
+  position:sticky;top:env(safe-area-inset-top,0px);z-index:40}
+.mast .rail{display:flex;align-items:center;gap:22px;min-height:70px;flex-wrap:wrap}
+.word{font-weight:800;font-size:17px;letter-spacing:.04em;text-decoration:none;
+  line-height:1.1;flex-shrink:0}
+.word span{display:block;font-weight:500;font-size:10px;letter-spacing:.17em;
+  color:var(--fg-3);margin-top:3px}
+nav.main{display:flex;gap:17px;flex-wrap:wrap;margin-left:auto}
+nav.main a{font-size:13.5px;color:var(--fg-2);text-decoration:none;font-weight:500;
+  padding:4px 0;border-bottom:2px solid transparent}
+nav.main a:hover,nav.main a.on{color:var(--fg);border-bottom-color:var(--accent)}
+.callbtn{font-size:14px;font-weight:600;background:var(--accent);color:#07121a;
+  padding:9px 16px;border-radius:2px;text-decoration:none;white-space:nowrap;
+  font-variant-numeric:tabular-nums}
+.callbtn small{display:block;font-size:9.5px;font-weight:500;letter-spacing:.06em;opacity:.72}
+
+.eyebrow{font-size:11.5px;letter-spacing:.13em;text-transform:uppercase;
+  color:var(--accent);font-weight:600}
+.lede{color:var(--fg-2);font-size:17px;max-width:62ch}
+.sec{padding-block:64px;border-top:1px solid var(--line)}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;
+  flex-wrap:wrap;margin-bottom:28px}
+.sec-head h2{font-size:clamp(22px,3vw,30px)}
+.more{font-size:13.5px;font-weight:600;color:var(--accent);text-decoration:none;
+  white-space:nowrap}
+.more:hover{text-decoration:underline}
+.pagehead{padding-block:40px 0}
+.pagehead h1{font-size:clamp(27px,4.2vw,42px);margin-block:12px 16px}
+
+.hero{padding-block:72px 56px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:repeating-linear-gradient(135deg,rgba(90,162,214,.05) 0 2px,transparent 2px 11px);
+  -webkit-mask-image:linear-gradient(100deg,transparent 46%,#000 100%);
+  mask-image:linear-gradient(100deg,transparent 46%,#000 100%)}
+.hero .rail{position:relative;z-index:1}
+.hero h1{font-size:clamp(31px,5.2vw,54px);max-width:19ch;margin-block:16px 20px}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px;align-items:center}
+.btn{font-size:14.5px;font-weight:600;padding:13px 22px;border-radius:2px;
+  text-decoration:none;display:inline-block;border:1px solid transparent}
+.btn-a{background:var(--accent);color:#07121a;font-variant-numeric:tabular-nums}
+.btn-b{border-color:var(--line-2);color:var(--fg)}
+.btn-b:hover{border-color:var(--accent);color:var(--accent)}
+
+.board{margin-top:48px;border:1px solid var(--line);background:var(--panel)}
+.board-top{display:flex;justify-content:space-between;align-items:center;gap:14px;
+  flex-wrap:wrap;padding:12px 18px;border-bottom:1px solid var(--line);
+  background:var(--panel-2)}
+.board-top .eyebrow{color:var(--fg-2)}
+.board-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(168px,1fr))}
+.bcell{padding:16px 18px;border-right:1px solid var(--line);
+  border-bottom:1px solid var(--line);text-decoration:none;display:block}
+.bcell:hover{background:var(--panel-2)}
+.bcell .lbl{font-size:14.5px;font-weight:600;color:var(--fg);min-width:0;line-height:1.25}
+.bcell .brands{font-family:var(--mono);font-size:10.5px;color:var(--fg-3);margin-top:9px;
+  line-height:1.65;min-width:0;overflow-wrap:anywhere}
+
+.grid{display:grid;gap:1px;background:var(--line);border:1px solid var(--line)}
+.g3{grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+.card{background:var(--panel);display:flex;flex-direction:column;text-decoration:none;
+  min-width:0}
+.card:hover{background:var(--panel-2)}
+.shot{aspect-ratio:4/3;max-width:100%;
+  background:repeating-linear-gradient(45deg,#1e252b 0 6px,#222a31 6px 12px);
+  display:flex;align-items:flex-end;padding:10px;border-bottom:1px solid var(--line)}
+.shot span{font-family:var(--mono);font-size:10px;letter-spacing:.09em;color:var(--fg-3);
+  text-transform:uppercase}
+.shot.has-img{padding:0;background:var(--panel);position:relative}
+.shot.has-img img{width:100%;height:100%;object-fit:contain;display:block}
+.card-body{padding:15px 16px 17px;display:flex;flex-direction:column;gap:7px;flex:1;
+  min-width:0}
+.card .brand{font-size:11.5px;letter-spacing:.11em;color:var(--accent);font-weight:600;
+  text-transform:uppercase}
+.card h3{font-size:16.5px;font-weight:600;letter-spacing:-.01em}
+.card .sub{font-size:13px;color:var(--fg-2);flex:1}
+.specline{font-family:var(--mono);font-size:11.5px;color:var(--fg-3);
+  display:flex;gap:8px;flex-wrap:wrap}
+.specline b{color:var(--fg-2);font-weight:500}
+.card .foot{display:flex;justify-content:space-between;align-items:center;gap:10px;
+  margin-top:4px;padding-top:11px;border-top:1px solid var(--line)}
+.quotecue{font-size:12.5px;font-weight:600;color:var(--accent);letter-spacing:.01em}
+.chip{font-size:10.5px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;
+  padding:3px 8px;border:1px solid var(--line-2);color:var(--fg-3);white-space:nowrap}
+
+.three{display:grid;gap:1px;background:var(--line);border:1px solid var(--line);
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.tc{background:var(--panel);padding:26px 22px;display:flex;flex-direction:column;
+  gap:11px;min-width:0}
+.tc h3{font-size:19px}
+.tc p{font-size:14px;color:var(--fg-2)}
+.tc .mark{font-family:var(--mono);font-size:11px;letter-spacing:.14em;color:var(--fg-3)}
+
+.proof{background:var(--panel);border-block:1px solid var(--line)}
+.proof .rail{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+  gap:26px;padding-block:30px}
+.pstat{min-width:0}
+.pstat b{display:block;font-family:var(--mono);font-size:25px;font-weight:600;
+  color:var(--fg);font-variant-numeric:tabular-nums;line-height:1.1}
+.pstat span{font-size:12.5px;color:var(--fg-3);display:block;margin-top:5px}
+
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1px;
+  background:var(--line);border:1px solid var(--line)}
+.ccell{background:var(--panel);padding:24px 22px;min-width:0}
+.ccell h4{font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--fg-3);margin:0 0 12px;font-weight:600}
+.ccell .big{font-family:var(--mono);font-size:21px;font-weight:600;letter-spacing:.01em;
+  display:block;overflow-wrap:anywhere;margin-bottom:6px}
+.ccell .small{font-family:var(--mono);font-size:14px;color:var(--fg-2);
+  overflow-wrap:anywhere}
+.ccell p{font-size:14px;color:var(--fg-2)}
+.hours{font-family:var(--mono);font-size:13.5px;color:var(--fg-2);line-height:1.9}
+.hours b{color:var(--fg);font-weight:500;display:inline-block;min-width:4.4em}
+
+footer{border-top:1px solid var(--line);background:var(--panel);padding-block:44px 34px;
+  font-size:13.5px;color:var(--fg-2)}
+footer .rail{display:grid;gap:30px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+footer h4{font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--fg-3);margin:0 0 12px;font-weight:600}
+footer a{color:var(--fg-2);text-decoration:none;display:block;padding:3px 0}
+footer a:hover{color:var(--accent)}
+.colophon{border-top:1px solid var(--line);margin-top:34px;padding-top:18px;
+  font-family:var(--mono);font-size:11px;color:var(--fg-3)}
+.colophon .owner{color:var(--fg-2);font-size:12px;margin-bottom:10px;
+  font-family:var(--display)}
+
+/* ── catalog ── */
+.cat-wrap{display:grid;grid-template-columns:248px 1fr;gap:28px;align-items:start;
+  padding-block:30px}
+.filters{position:sticky;top:calc(90px + env(safe-area-inset-top,0px));
+  border:1px solid var(--line);background:var(--panel);min-width:0;
+  max-height:calc(100vh - 110px);overflow-y:auto}
+.fgroup{padding:15px 16px;border-bottom:1px solid var(--line)}
+.fgroup:last-child{border-bottom:0}
+.fgroup h4{font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--fg-3);margin:0 0 4px;font-weight:600;
+  display:flex;justify-content:space-between;align-items:center}
+.fgroup .hint{font-size:11px;color:var(--fg-3);font-weight:400;letter-spacing:0;
+  text-transform:none;margin-bottom:9px;display:block}
+.fopt{display:flex;align-items:center;gap:9px;font-size:13.5px;color:var(--fg-2);
+  padding:4px 0;cursor:pointer}
+.fopt input{accent-color:var(--accent);margin:0;flex-shrink:0}
+.fopt:hover{color:var(--fg)}
+.fopt.off{opacity:.33;cursor:default}
+.fopt.off:hover{color:var(--fg-2)}
+.search{width:100%;background:var(--ground);border:1px solid var(--line-2);color:var(--fg);
+  font-family:var(--mono);font-size:13px;padding:10px 12px;border-radius:2px}
+.resbar{display:flex;justify-content:space-between;align-items:center;gap:14px;
+  flex-wrap:wrap;margin-bottom:16px;font-size:13.5px;color:var(--fg-3);
+  font-variant-numeric:tabular-nums}
+.resbar select{background:var(--panel);color:var(--fg);border:1px solid var(--line-2);
+  font-size:13px;padding:6px 10px;border-radius:2px}
+.clearbtn{background:none;border:1px solid var(--line-2);color:var(--fg-2);
+  font-size:12.5px;font-weight:500;padding:6px 12px;border-radius:2px;cursor:pointer}
+.clearbtn:hover{border-color:var(--accent);color:var(--accent)}
+.empty{padding:50px 20px;text-align:center;color:var(--fg-3);border:1px solid var(--line);
+  background:var(--panel)}
+.activebar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.pill{font-size:12px;background:var(--accent-dim);color:#dcecf7;border:0;
+  padding:5px 10px;border-radius:2px;cursor:pointer;font-family:var(--display)}
+.pill:hover{background:var(--accent-deep)}
+.pill::after{content:" ×";font-weight:700}
+@media (max-width:880px){.cat-wrap{grid-template-columns:1fr}
+  .filters{position:static;max-height:none}}
+
+/* ── unit page ── */
+.crumb{font-family:var(--mono);font-size:11.5px;color:var(--fg-3);padding-block:20px 0}
+.crumb a{color:var(--fg-3);text-decoration:none}
+.crumb a:hover{color:var(--accent)}
+.unit{display:grid;grid-template-columns:1.05fr .95fr;gap:38px;padding-block:24px 50px;
+  align-items:start}
+@media (max-width:900px){.unit{grid-template-columns:1fr;gap:28px}}
+.gallery{display:grid;gap:8px;grid-template-columns:repeat(3,1fr);min-width:0}
+.gallery .shot{border:1px solid var(--line);aspect-ratio:1}
+.gallery .shot:first-child{grid-column:1/-1;aspect-ratio:4/3}
+.unit h1{font-size:clamp(24px,3.4vw,35px);margin-block:10px 14px}
+.quotebar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:13px 16px;
+  border:1px solid var(--accent-dim);background:rgba(90,162,214,.07);margin-block:18px}
+.quotebar .st{font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--accent);font-weight:700}
+.quotebar .meta{font-size:13px;color:var(--fg-2);margin-left:auto;font-family:var(--mono)}
+.specs{width:100%;border-collapse:collapse;font-size:14px;margin-block:8px 0}
+.specs th,.specs td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);
+  vertical-align:top}
+.specs th{font-size:12.5px;letter-spacing:.05em;text-transform:uppercase;
+  color:var(--fg-3);font-weight:600;width:42%}
+.specs td{font-family:var(--mono);font-size:13.5px}
+.specs td.tbd{color:var(--fg-3);font-style:italic}
+.xref{border:1px solid var(--line);background:var(--panel);padding:18px;margin-block:26px}
+.xref h3{font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--accent);font-weight:600;margin-bottom:10px}
+.xref p{font-size:14.5px;color:var(--fg-2)}
+.xref .tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}
+.ctabox{border:1px solid var(--line-2);background:var(--panel);padding:20px;
+  margin-block:26px}
+.ctabox .num{font-family:var(--mono);font-size:23px;font-weight:600;letter-spacing:.02em}
+.ctabox p{font-size:13.5px;color:var(--fg-3);margin-top:6px}
+.pending{border:1px dashed var(--line-2);padding:14px 16px;margin-block:22px;
+  font-size:13.5px;color:var(--fg-3)}
+
+/* ── prose pages ── */
+.prose{max-width:68ch;padding-block:8px 20px}
+.prose h2{font-size:clamp(20px,2.6vw,27px);margin-block:38px 14px}
+.prose h3{font-size:18px;margin-block:26px 8px;font-weight:600}
+.prose p{color:var(--fg-2);margin-bottom:16px;font-size:16.5px}
+.prose ul{color:var(--fg-2);padding-left:20px;margin-bottom:18px}
+.prose li{margin-bottom:9px}
+.quote{border-left:2px solid var(--accent);padding:4px 0 4px 20px;margin-block:26px;
+  font-size:18px;color:var(--fg)}
+.twocol{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:34px}
+</style></head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast"><div class="rail">
+  <a class="word" href="index.html">STERLING PUMP SYSTEMS<span>HIGHLAND, MICHIGAN</span></a>
+  <nav class="main" aria-label="Main"><a href="index.html">Home</a><a href="catalog.html">Equipment</a><a href="rebuilds.html">Rebuilds</a><a href="custom-systems.html" class="on">Custom Systems</a><a href="who-we-are.html">Who We Are</a><a href="contact.html">Contact</a></nav>
+  <a class="callbtn" href="contact.html">(248) 807-5405<small>MON&ndash;FRI 9 TO 5</small></a>
+</div></header><main id="main"><div class="rail pagehead"><div class="eyebrow">Custom systems</div><h1>Built to your specification</h1><p class="lede">Custom-engineered vacuum systems designed and built for reliability, efficiency and long-term durability. We can work from your existing design or develop a full in-house system design tailored to your operation.</p></div><div class="rail">
+<div class="prose">
+  <h2>Two ways a build starts</h2>
+  <p><b>You bring the design.</b> If you have drawings and a specification, we build to
+  them. Welding and pipe fitting are inspected to spec before the system leaves the shop.</p>
+  <p><b>We develop the design.</b> If you have a process and a problem rather than a
+  drawing, we develop a full in-house system design around how you actually run.</p>
+
+  <h2>What a packaged system includes</h2>
+  <ul>
+    <li>The pump, sized to the duty rather than to a catalog page</li>
+    <li>Separator and seal fluid handling, including full recirculation where the
+    application calls for it</li>
+    <li>Heat exchanger, where the seal fluid needs to run on a closed loop</li>
+    <li>Motor, controls and instrumentation</li>
+    <li>Everything mounted, piped and tested on a skid, so it lands and gets wired</li>
+  </ul>
+
+  <h2>Materials and service</h2>
+  <p>Carbon steel and stainless configurations. Stainless throughout is what puts a
+  system into chemical and food service where a carbon steel package would not pass.
+  Explosion proof configurations where the area classification requires it.</p>
+</div>
+<div class="sec-head" style="margin-top:46px"><div>
+  <div class="eyebrow">Built systems</div>
+  <h2 style="margin-top:10px;font-size:24px">Packaged systems in the catalog</h2></div>
+  <a class="more" href="catalog.html#vacuum-systems">See all &rarr;</a></div>
+<div class="grid g3"><a class="card" href="unit-busch-ra-0630-system.html" data-cat="Vacuum Systems &amp; Skids" data-brand="Busch" data-cfm="Not specified" data-hp="Not specified" data-mat="Not specified" data-cfg="Packaged system or skid" data-hg="Not specified" data-q="busch ra-0630 busch ra-0630 dual pump vacuum system vacuum systems &amp; skids buschra0630buschra0630dualpumpvacuumsystemvacuumsystems&amp;skids"><div class="shot"><span>Photo pending</span></div>
+  <div class="card-body">
+    <div class="brand">Busch</div>
+    <h3>RA-0630</h3>
+    <div class="sub">Busch RA-0630 Dual Pump Vacuum System</div>
+    
+    <div class="foot"><span class="quotecue">Request a quote &rarr;</span></div>
+  </div></a><a class="card" href="unit-busch-ra-0630-980cfm-system-25hp.html" data-cat="Vacuum Systems &amp; Skids" data-brand="Busch" data-cfm="500 to 1,000 CFM" data-hp="25 to 75 HP" data-mat="Not specified" data-cfg="Packaged system or skid" data-hg="Not specified" data-q="busch ra-0630 980 cfm busch ra-0630 dual rotary vane vacuum pump skid, 25 hp, receiver tank vacuum systems &amp; skids buschra0630980cfmbuschra0630dualrotaryvanevacuumpumpskid25hpreceivertankvacuumsystems&amp;skids"><div class="shot has-img"><img src="img/busch-ra-0630-980cfm-system-25hp-card.jpg" alt="Busch RA-0630" loading="lazy" width="600" height="450"></div>
+  <div class="card-body">
+    <div class="brand">Busch</div>
+    <h3>RA-0630</h3>
+    <div class="sub">980 CFM Busch RA-0630 Dual Rotary Vane Vacuum Pump Skid, 25 HP, receiver tank</div>
+    <div class="specline"><b>980</b> CFM · <b>25</b> HP</div>
+    <div class="foot"><span class="quotecue">Request a quote &rarr;</span></div>
+  </div></a><a class="card" href="unit-dekker-vmx0753.html" data-cat="Vacuum Systems &amp; Skids" data-brand="Dekker" data-cfm="500 to 1,000 CFM" data-hp="25 to 75 HP" data-mat="Not specified" data-cfg="Packaged system or skid" data-hg="29&quot; HgV" data-q="dekker vmx0753 750 cfm dekker vmax vmx0753 vacuum pumping system, 50 hp vacuum systems &amp; skids dekkervmx0753750cfmdekkervmaxvmx0753vacuumpumpingsystem50hpvacuumsystems&amp;skids"><div class="shot"><span>Photo pending</span></div>
+  <div class="card-body">
+    <div class="brand">Dekker</div>
+    <h3>VMX0753</h3>
+    <div class="sub">750 CFM Dekker Vmax VMX0753 Vacuum Pumping System, 50 HP</div>
+    <div class="specline"><b>750</b> CFM · <b>50</b> HP · <b>29"</b> HgV</div>
+    <div class="foot"><span class="quotecue">Request a quote &rarr;</span></div>
+  </div></a><a class="card" href="unit-dekker-dual-pump-skid.html" data-cat="Vacuum Systems &amp; Skids" data-brand="Dekker" data-cfm="500 to 1,000 CFM" data-hp="Not specified" data-mat="Stainless steel" data-cfg="Packaged system or skid" data-hg="29&quot; HgV" data-q="dekker dual pump skid 900 cfm dekker dual pump liquid ring vacuum skid, 316 stainless, high temp, 450 cfm per pump vacuum systems &amp; skids dekkerdualpumpskid900cfmdekkerdualpumpliquidringvacuumskid316stainlesshightemp450cfmperpumpvacuumsystems&amp;skids"><div class="shot"><span>Photo pending</span></div>
+  <div class="card-body">
+    <div class="brand">Dekker</div>
+    <h3>Dual pump skid</h3>
+    <div class="sub">900 CFM Dekker Dual Pump Liquid Ring Vacuum Skid, 316 stainless, high temp, 450 CFM per pump</div>
+    <div class="specline"><b>900</b> CFM · <b>29"</b> HgV · Stainless steel</div>
+    <div class="foot"><span class="quotecue">Request a quote &rarr;</span></div>
+  </div></a><a class="card" href="unit-kinney-klr-550.html" data-cat="Vacuum Systems &amp; Skids" data-brand="Kinney" data-cfm="1,000 CFM and up" data-hp="75 HP and up" data-mat="Stainless steel" data-cfg="Packaged system or skid" data-hg="29&quot; HgV" data-q="kinney klr-550 1,100 cfm kinney klr-550 dual stage stainless distillation vacuum skid, 100 hp, explosion proof, 450 gallon vessel vacuum systems &amp; skids kinneyklr5501100cfmkinneyklr550dualstagestainlessdistillationvacuumskid100hpexplosionproof450gallonvesselvacuumsystems&amp;skids"><div class="shot has-img"><img src="img/kinney-klr-550-card.jpg" alt="Kinney KLR-550" loading="lazy" width="600" height="450"></div>
+  <div class="card-body">
+    <div class="brand">Kinney</div>
+    <h3>KLR-550</h3>
+    <div class="sub">1,100 CFM Kinney KLR-550 Dual Stage Stainless Distillation Vacuum Skid, 100 HP, explosion proof, 450 gallon vessel</div>
+    <div class="specline"><b>1,100</b> CFM · <b>100</b> HP · <b>29"</b> HgV · Stainless steel</div>
+    <div class="foot"><span class="quotecue">Request a quote &rarr;</span></div>
+  </div></a><a class="card" href="unit-kinney-klrc-300.html" data-cat="Vacuum Systems &amp; Skids" data-brand="Kinney" data-cfm="100 to 500 CFM" data-hp="Not specified" data-mat="Not specified" data-cfg="Packaged system or skid" data-hg="Not specified" data-q="kinney klrc-300 300 cfm kinney klrc-300 liquid ring vacuum system vacuum systems &amp; skids kinneyklrc300300cfmkinneyklrc300liquidringvacuumsystemvacuumsystems&amp;skids"><div class="shot has-img"><img src="img/kinney-klrc-300-card.jpg" alt="Kinney KLRC-300" loading="lazy" width="600" height="450"></div>
+  <div class="card-body">
+    <div class="brand">Kinney</div>
+    <h3>KLRC-300</h3>
+    <div class="sub">300 CFM Kinney KLRC-300 Liquid Ring Vacuum System</div>
+    <div class="specline"><b>300</b> CFM</div>
+    <div class="foot"><span class="quotecue">Request a quote &rarr;</span></div>
+  </div></a><a class="card" href="unit-kinney-klrc-550.html" data-cat="Vacuum Systems &amp; Skids" data-brand="Kinney" data-cfm="1,000 CFM and up" data-hp="Not specified" data-mat="Stainless steel" data-cfg="Packaged system or skid" data-hg="Not specified" data-q="kinney klrc-550 1,100 cfm kinney klrc-550 dual liquid ring vacuum system, stainless, explosion proof vacuum systems &amp; skids kinneyklrc5501100cfmkinneyklrc550dualliquidringvacuumsystemstainlessexplosionproofvacuumsystems&amp;skids"><div class="shot has-img"><img src="img/kinney-klrc-550-card.jpg" alt="Kinney KLRC-550" loading="lazy" width="600" height="450"></div>
+  <div class="card-body">
+    <div class="brand">Kinney</div>
+    <h3>KLRC-550</h3>
+    <div class="sub">1,100 CFM Kinney KLRC-550 Dual Liquid Ring Vacuum System, stainless, explosion proof</div>
+    <div class="specline"><b>1,100</b> CFM · Stainless steel</div>
+    <div class="foot"><span class="quotecue">Request a quote &rarr;</span></div>
+  </div></a><a class="card" href="unit-sihi-lph-55320-300cfm-carbon-2.html" data-cat="Vacuum Systems &amp; Skids" data-brand="Sihi" data-cfm="100 to 500 CFM" data-hp="Not specified" data-mat="Carbon steel" data-cfg="Packaged system or skid" data-hg="29&quot; HgV" data-q="sihi lph-55320 300 cfm sihi lph-55320 liquid ring vacuum skid, carbon steel, full recovery system vacuum systems &amp; skids sihilph55320300cfmsihilph55320liquidringvacuumskidcarbonsteelfullrecoverysystemvacuumsystems&amp;skids"><div class="shot"><span>Photo pending</span></div>
+  <div class="card-body">
+    <div class="brand">Sihi</div>
+    <h3>LPH-55320</h3>
+    <div class="sub">300 CFM Sihi LPH-55320 Liquid Ring Vacuum Skid, carbon steel, full recovery system</div>
+    <div class="specline"><b>300</b> CFM · <b>29"</b> HgV · Carbon steel</div>
+    <div class="foot"><span class="quotecue">Request a quote &rarr;</span></div>
+  </div></a><a class="card" href="unit-sihi-lph-55320-300cfm-stainless-2.html" data-cat="Vacuum Systems &amp; Skids" data-brand="Sihi" data-cfm="100 to 500 CFM" data-hp="Not specified" data-mat="Stainless steel" data-cfg="Packaged system or skid" data-hg="Not specified" data-q="sihi lph-55320 300 cfm sihi lph-55320 liquid ring vacuum system, stainless, explosion proof vacuum systems &amp; skids sihilph55320300cfmsihilph55320liquidringvacuumsystemstainlessexplosionproofvacuumsystems&amp;skids"><div class="shot has-img"><img src="img/sihi-lph-55320-300cfm-stainless-2-card.jpg" alt="Sihi LPH-55320" loading="lazy" width="600" height="450"></div>
+  <div class="card-body">
+    <div class="brand">Sihi</div>
+    <h3>LPH-55320</h3>
+    <div class="sub">300 CFM Sihi LPH-55320 Liquid Ring Vacuum System, stainless, explosion proof</div>
+    <div class="specline"><b>300</b> CFM · Stainless steel</div>
+    <div class="foot"><span class="quotecue">Request a quote &rarr;</span></div>
+  </div></a><a class="card" href="unit-sihi-lph-65327-500cfm-stainless-system.html" data-cat="Vacuum Systems &amp; Skids" data-brand="Sihi" data-cfm="500 to 1,000 CFM" data-hp="Not specified" data-mat="Stainless steel" data-cfg="Packaged system or skid" data-hg="Not specified" data-q="sihi lph-65327 500 cfm sihi lph-65327 liquid ring vacuum system, stainless, explosion proof, kalrez two sided seals vacuum systems &amp; skids sihilph65327500cfmsihilph65327liquidringvacuumsystemstainlessexplosionproofkalreztwosidedsealsvacuumsystems&amp;skids"><div class="shot has-img"><img src="img/sihi-lph-65327-500cfm-stainless-system-card.jpg" alt="Sihi LPH-65327" loading="lazy" width="600" height="450"></div>
+  <div class="card-body">
+    <div class="brand">Sihi</div>
+    <h3>LPH-65327</h3>
+    <div class="sub">500 CFM Sihi LPH-65327 Liquid Ring Vacuum System, stainless, explosion proof, Kalrez two sided seals</div>
+    <div class="specline"><b>500</b> CFM · Stainless steel</div>
+    <div class="foot"><span class="quotecue">Request a quote &rarr;</span></div>
+  </div></a><a class="card" href="unit-sihi-lph-75320-stainless-system.html" data-cat="Vacuum Systems &amp; Skids" data-brand="Sihi" data-cfm="Not specified" data-hp="Not specified" data-mat="Stainless steel" data-cfg="Packaged system or skid" data-hg="Not specified" data-q="sihi lph-75320 sihi lph-75320 liquid ring vacuum system, stainless, explosion proof vacuum systems &amp; skids sihilph75320sihilph75320liquidringvacuumsystemstainlessexplosionproofvacuumsystems&amp;skids"><div class="shot"><span>Photo pending</span></div>
+  <div class="card-body">
+    <div class="brand">Sihi</div>
+    <h3>LPH-75320</h3>
+    <div class="sub">Sihi LPH-75320 Liquid Ring Vacuum System, stainless, explosion proof</div>
+    <div class="specline">Stainless steel</div>
+    <div class="foot"><span class="quotecue">Request a quote &rarr;</span></div>
+  </div></a><a class="card" href="unit-sihi-lph-80557-2000cfm-stainless-system-125hp.html" data-cat="Vacuum Systems &amp; Skids" data-brand="Sihi" data-cfm="1,000 CFM and up" data-hp="75 HP and up" data-mat="Stainless steel" data-cfg="Packaged system or skid" data-hg="Not specified" data-q="sihi lph-80557 2,000 cfm sihi lph-80557 liquid ring vacuum skid, 316 stainless, 125 hp, explosion proof motor, heat exchanger vacuum systems &amp; skids sihilph805572000cfmsihilph80557liquidringvacuumskid316stainless125hpexplosionproofmotorheatexchangervacuumsystems&amp;skids"><div class="shot"><span>Photo pending</span></div>
+  <div class="card-body">
+    <div class="brand">Sihi</div>
+    <h3>LPH-80557</h3>
+    <div class="sub">2,000 CFM Sihi LPH-80557 Liquid Ring Vacuum Skid, 316 stainless, 125 HP, explosion proof motor, heat exchanger</div>
+    <div class="specline"><b>2,000</b> CFM · <b>125</b> HP · Stainless steel</div>
+    <div class="foot"><span class="quotecue">Request a quote &rarr;</span></div>
+  </div></a><a class="card" href="unit-sihi-lph-85557.html" data-cat="Vacuum Systems &amp; Skids" data-brand="Sihi" data-cfm="1,000 CFM and up" data-hp="Not specified" data-mat="Stainless steel" data-cfg="Packaged system or skid" data-hg="Not specified" data-q="sihi lph-85557 2,200 cfm sihi lph-85557 liquid ring vacuum system, stainless, full recirculation vacuum systems &amp; skids sihilph855572200cfmsihilph85557liquidringvacuumsystemstainlessfullrecirculationvacuumsystems&amp;skids"><div class="shot has-img"><img src="img/sihi-lph-85557-card.jpg" alt="Sihi LPH-85557" loading="lazy" width="600" height="450"></div>
+  <div class="card-body">
+    <div class="brand">Sihi</div>
+    <h3>LPH-85557</h3>
+    <div class="sub">2,200 CFM Sihi LPH-85557 Liquid Ring Vacuum System, stainless, full recirculation</div>
+    <div class="specline"><b>2,200</b> CFM · Stainless steel</div>
+    <div class="foot"><span class="quotecue">Request a quote &rarr;</span></div>
+  </div></a><a class="card" href="unit-sihi-lphy-45317-stainless-2.html" data-cat="Vacuum Systems &amp; Skids" data-brand="Sihi" data-cfm="Not specified" data-hp="10 to 25 HP" data-mat="Stainless steel" data-cfg="Packaged system or skid" data-hg="Not specified" data-q="sihi lphy-45317 sihi lphy-45317 liquid ring vacuum pump system, stainless plated, 10 hp baldor, 1760 rpm, 230/460 v, frame 215tc vacuum systems &amp; skids sihilphy45317sihilphy45317liquidringvacuumpumpsystemstainlessplated10hpbaldor1760rpm230460vframe215tcvacuumsystems&amp;skids"><div class="shot has-img"><img src="img/sihi-lphy-45317-stainless-2-card.jpg" alt="Sihi LPHY-45317" loading="lazy" width="600" height="450"></div>
+  <div class="card-body">
+    <div class="brand">Sihi</div>
+    <h3>LPHY-45317</h3>
+    <div class="sub">Sihi LPHY-45317 Liquid Ring Vacuum Pump System, stainless plated, 10 HP Baldor, 1760 RPM, 230/460 V, frame 215TC</div>
+    <div class="specline"><b>10</b> HP · Stainless steel</div>
+    <div class="foot"><span class="quotecue">Request a quote &rarr;</span></div>
+  </div></a><a class="card" href="unit-sihi-recirculation-system.html" data-cat="Vacuum Systems &amp; Skids" data-brand="Sihi" data-cfm="1,000 CFM and up" data-hp="Not specified" data-mat="Stainless steel" data-cfg="Packaged system or skid" data-hg="Not specified" data-q="sihi recirculation system 1,000 cfm sihi liquid ring vacuum recirculation system, stainless, explosion proof vacuum systems &amp; skids sihirecirculationsystem1000cfmsihiliquidringvacuumrecirculationsystemstainlessexplosionproofvacuumsystems&amp;skids"><div class="shot"><span>Photo pending</span></div>
+  <div class="card-body">
+    <div class="brand">Sihi</div>
+    <h3>Recirculation system</h3>
+    <div class="sub">1,000 CFM Sihi Liquid Ring Vacuum Recirculation System, stainless, explosion proof</div>
+    <div class="specline"><b>1,000</b> CFM · Stainless steel</div>
+    <div class="foot"><span class="quotecue">Request a quote &rarr;</span></div>
+  </div></a><a class="card" href="unit-sihi-2-500-cfm-skid.html" data-cat="Vacuum Systems &amp; Skids" data-brand="Sihi" data-cfm="1,000 CFM and up" data-hp="75 HP and up" data-mat="Not specified" data-cfg="Packaged system or skid" data-hg="29&quot; HgV" data-q="sihi 2,500 cfm skid 2,500 cfm sihi liquid ring vacuum skid, 200 hp, full recovery system, heat exchanger vacuum systems &amp; skids sihi2500cfmskid2500cfmsihiliquidringvacuumskid200hpfullrecoverysystemheatexchangervacuumsystems&amp;skids"><div class="shot"><span>Photo pending</span></div>
+  <div class="card-body">
+    <div class="brand">Sihi</div>
+    <h3>2,500 CFM skid</h3>
+    <div class="sub">2,500 CFM Sihi Liquid Ring Vacuum Skid, 200 HP, full recovery system, heat exchanger</div>
+    <div class="specline"><b>2,500</b> CFM · <b>200</b> HP · <b>29"</b> HgV</div>
+    <div class="foot"><span class="quotecue">Request a quote &rarr;</span></div>
+  </div></a><a class="card" href="unit-travaini-tro-400s.html" data-cat="Vacuum Systems &amp; Skids" data-brand="Travaini" data-cfm="Not specified" data-hp="Not specified" data-mat="Not specified" data-cfg="Packaged system or skid" data-hg="Not specified" data-q="travaini tro-400s travaini tro-400s liquid ring oil sealed vacuum system vacuum systems &amp; skids travainitro400stravainitro400sliquidringoilsealedvacuumsystemvacuumsystems&amp;skids"><div class="shot has-img"><img src="img/travaini-tro-400s-card.jpg" alt="Travaini TRO-400S" loading="lazy" width="600" height="450"></div>
+  <div class="card-body">
+    <div class="brand">Travaini</div>
+    <h3>TRO-400S</h3>
+    <div class="sub">Travaini TRO-400S Liquid Ring Oil Sealed Vacuum System</div>
+    
+    <div class="foot"><span class="quotecue">Request a quote &rarr;</span></div>
+  </div></a><a class="card" href="unit-travaini-tro-500.html" data-cat="Vacuum Systems &amp; Skids" data-brand="Travaini" data-cfm="Not specified" data-hp="25 to 75 HP" data-mat="Not specified" data-cfg="Packaged system or skid" data-hg="Not specified" data-q="travaini tro-500 travaini tro-500 liquid ring vacuum pump system, 40 hp, separator tank, air cooled heat exchanger vacuum systems &amp; skids travainitro500travainitro500liquidringvacuumpumpsystem40hpseparatortankaircooledheatexchangervacuumsystems&amp;skids"><div class="shot has-img"><img src="img/travaini-tro-500-card.jpg" alt="Travaini TRO-500" loading="lazy" width="600" height="450"></div>
+  <div class="card-body">
+    <div class="brand">Travaini</div>
+    <h3>TRO-500</h3>
+    <div class="sub">Travaini TRO-500 Liquid Ring Vacuum Pump System, 40 HP, separator tank, air cooled heat exchanger</div>
+    <div class="specline"><b>40</b> HP</div>
+    <div class="foot"><span class="quotecue">Request a quote &rarr;</span></div>
+  </div></a><a class="card" href="unit-custom-distillation-skid.html" data-cat="Vacuum Systems &amp; Skids" data-brand="Custom" data-cfm="Not specified" data-hp="Not specified" data-mat="Stainless steel" data-cfg="Packaged system or skid" data-hg="Not specified" data-q="custom distillation skid liquid ring vacuum product distillation skid, 316 stainless, product storage, piping, full recovery system vacuum systems &amp; skids customdistillationskidliquidringvacuumproductdistillationskid316stainlessproductstoragepipingfullrecoverysystemvacuumsystems&amp;skids"><div class="shot has-img"><img src="img/custom-distillation-skid-card.jpg" alt="Custom Distillation skid" loading="lazy" width="600" height="450"></div>
+  <div class="card-body">
+    <div class="brand">Custom</div>
+    <h3>Distillation skid</h3>
+    <div class="sub">Liquid Ring Vacuum Product Distillation Skid, 316 stainless, product storage, piping, full recovery system</div>
+    <div class="specline">Stainless steel</div>
+    <div class="foot"><span class="quotecue">Request a quote &rarr;</span></div>
+  </div></a><a class="card" href="unit-custom-300-cfm-vfd-skid.html" data-cat="Vacuum Systems &amp; Skids" data-brand="Custom" data-cfm="100 to 500 CFM" data-hp="25 to 75 HP" data-mat="Stainless steel" data-cfg="Packaged system or skid" data-hg="29&quot; HgV" data-q="custom 300 cfm vfd skid 300 cfm liquid ring vacuum skid, stainless, 25 hp, vfd, full recovery system vacuum systems &amp; skids custom300cfmvfdskid300cfmliquidringvacuumskidstainless25hpvfdfullrecoverysystemvacuumsystems&amp;skids"><div class="shot has-img"><img src="img/custom-300-cfm-vfd-skid-card.jpg" alt="Custom 300 CFM VFD skid" loading="lazy" width="600" height="450"></div>
+  <div class="card-body">
+    <div class="brand">Custom</div>
+    <h3>300 CFM VFD skid</h3>
+    <div class="sub">300 CFM Liquid Ring Vacuum Skid, stainless, 25 HP, VFD, full recovery system</div>
+    <div class="specline"><b>300</b> CFM · <b>25</b> HP · <b>29"</b> HgV · Stainless steel</div>
+    <div class="foot"><span class="quotecue">Request a quote &rarr;</span></div>
+  </div></a><a class="card" href="unit-custom-300-cfm-skid.html" data-cat="Vacuum Systems &amp; Skids" data-brand="Custom" data-cfm="100 to 500 CFM" data-hp="25 to 75 HP" data-mat="Not specified" data-cfg="Packaged system or skid" data-hg="29&quot; HgV" data-q="custom 300 cfm skid 300 cfm liquid ring vacuum skid, 25 hp, full recovery system vacuum systems &amp; skids custom300cfmskid300cfmliquidringvacuumskid25hpfullrecoverysystemvacuumsystems&amp;skids"><div class="shot"><span>Photo pending</span></div>
+  <div class="card-body">
+    <div class="brand">Custom</div>
+    <h3>300 CFM skid</h3>
+    <div class="sub">300 CFM Liquid Ring Vacuum Skid, 25 HP, full recovery system</div>
+    <div class="specline"><b>300</b> CFM · <b>25</b> HP · <b>29"</b> HgV</div>
+    <div class="foot"><span class="quotecue">Request a quote &rarr;</span></div>
+  </div></a><a class="card" href="unit-custom-1-000-gal-chamber-stainless-system.html" data-cat="Vacuum Systems &amp; Skids" data-brand="Custom" data-cfm="Not specified" data-hp="Not specified" data-mat="Stainless steel" data-cfg="Packaged system or skid" data-hg="29&quot; HgV" data-q="custom 1,000 gal chamber 1,000 gallon vacuum chamber with intercooler, 316 stainless, 300 psi pressure chamber vacuum systems &amp; skids custom1000galchamber1000gallonvacuumchamberwithintercooler316stainless300psipressurechambervacuumsystems&amp;skids"><div class="shot"><span>Photo pending</span></div>
+  <div class="card-body">
+    <div class="brand">Custom</div>
+    <h3>1,000 gal chamber</h3>
+    <div class="sub">1,000 Gallon Vacuum Chamber with intercooler, 316 stainless, 300 PSI pressure chamber</div>
+    <div class="specline"><b>29"</b> HgV · Stainless steel</div>
+    <div class="foot"><span class="quotecue">Request a quote &rarr;</span></div>
+  </div></a><a class="card" href="unit-custom-1-000-gal-chamber-stainless-system-2.html" data-cat="Vacuum Systems &amp; Skids" data-brand="Custom" data-cfm="Not specified" data-hp="Not specified" data-mat="Stainless steel" data-cfg="Packaged system or skid" data-hg="29&quot; HgV" data-q="custom 1,000 gal chamber 1,000 gallon vacuum chamber with intercooler, 316 stainless, 150 psi pressure chamber vacuum systems &amp; skids custom1000galchamber1000gallonvacuumchamberwithintercooler316stainless150psipressurechambervacuumsystems&amp;skids"><div class="shot has-img"><img src="img/custom-1-000-gal-chamber-stainless-system-2-card.jpg" alt="Custom 1,000 gal chamber" loading="lazy" width="600" height="450"></div>
+  <div class="card-body">
+    <div class="brand">Custom</div>
+    <h3>1,000 gal chamber</h3>
+    <div class="sub">1,000 Gallon Vacuum Chamber with intercooler, 316 stainless, 150 PSI pressure chamber</div>
+    <div class="specline"><b>29"</b> HgV · Stainless steel</div>
+    <div class="foot"><span class="quotecue">Request a quote &rarr;</span></div>
+  </div></a></div></div></main>
+<footer><div class="rail">
+  <div>
+    <h4>Sterling Pump Systems</h4>
+    <p>184 W Wardlow Road<br>Highland, MI 48357</p>
+    <p style="margin-top:12px;font-family:var(--mono);font-size:14px">(248) 807-5405<br>(248) 981-2066</p>
+    <p style="margin-top:8px;font-family:var(--mono);font-size:13px;overflow-wrap:anywhere">aaapump1@gmail.com</p>
+  </div>
+  <div><h4>Equipment</h4><a href="catalog.html#liquid-ring-vacuum-pumps">Liquid Ring Vacuum Pumps</a><a href="catalog.html#rotary-vane-vacuum-pumps">Rotary Vane Vacuum Pumps</a><a href="catalog.html#blowers-vacuum-boosters">Blowers & Vacuum Boosters</a><a href="catalog.html#vacuum-systems">Vacuum Systems & Skids</a><a href="catalog.html#process-transfer-pumps">Process & Transfer Pumps</a><a href="catalog.html#motors-drives">Motors & Drives</a></div>
+  <div><h4>Services</h4>
+    <a href="catalog.html">Bare pumps</a><a href="rebuilds.html">Rebuilds</a>
+    <a href="custom-systems.html">Custom vacuum systems</a>
+    <a href="custom-systems.html">System design</a></div>
+  <div><h4>Company</h4>
+    <a href="who-we-are.html">Who we are</a><a href="contact.html">Contact</a>
+    <p style="font-size:13.5px;margin-top:10px">Chemical processing, woodworking, and
+    food and drink production. Custom solutions for businesses across North America.</p></div>
+  <div class="colophon rail" style="grid-column:1/-1;padding-inline:0">
+    <div class="owner">&copy; 2026 Sterling Pump Parts and Services. All rights reserved.
+    Sterling Pump Systems is a trading name of Sterling Pump Parts and Services, Highland, Michigan.</div>
+    
+  </div>
+</div></footer></body></html>

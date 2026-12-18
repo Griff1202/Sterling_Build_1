@@ -1,0 +1,17 @@
+# The site is pre-built static HTML; Netlify has nothing to compile.
+# publish is "public" so that everything in src/ stays out of the served tree.
+[build]
+  publish = "public"
+
+[[headers]]
+  for = "/img/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/*.html"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "SAMEORIGIN"
+    Referrer-Policy = "strict-origin-when-cross-origin"
