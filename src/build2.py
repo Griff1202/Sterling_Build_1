@@ -667,7 +667,7 @@ home_body = ribbon("sterlingpumpsystems.com") + mast("Home") + """
 <section class="sec"><div class="rail">
   <div class="sec-head"><div><div class="eyebrow">From the catalog</div>
     <h2 style="margin-top:10px">Selected units</h2></div>
-    <a class="more" href="catalog.html">All 48 units &rarr;</a></div>
+    <a class="more" href="catalog.html">All """ + str(len(UNITS)) + """ units &rarr;</a></div>
   <div class="grid g3">""" + "".join(card(u) for u in featured) + """</div>
 </div></section>
 
