@@ -15,6 +15,14 @@
 /* .card sets display:flex, which outranks the UA stylesheet's [hidden]{display:none}.
    Without this the filter sets .hidden on a card and nothing visibly happens. */
 [hidden]{display:none!important}
+/* Netlify injects a fixed-position badge iframe (#nl-badge-frame, z-index
+   2147483645) into every page on the Free plan. Hiding it is a workaround,
+   not a setting: the badge is a condition of that plan, and the supported
+   way to remove it is the $9/mo Personal plan, where it becomes a switch
+   under Project configuration > General. If the badge ever reappears,
+   Netlify changed the markup -- re-check the element id before editing this,
+   and consider just paying for the plan. */
+#nl-badge-frame{display:none!important}
 body{margin:0;background:var(--ground);color:var(--fg);
   font-family:var(--display);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
 img{max-width:100%}
