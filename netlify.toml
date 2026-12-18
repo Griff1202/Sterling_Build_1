@@ -15,3 +15,18 @@
     X-Content-Type-Options = "nosniff"
     X-Frame-Options = "SAMEORIGIN"
     Referrer-Policy = "strict-origin-when-cross-origin"
+
+# The GoDaddy site these URLs come from served /equipment and /gallery.
+# Neither name exists in this build (/equipment became /catalog, and there is
+# no gallery page), so without these every inbound link and indexed result
+# for them lands on the 404. /who-we-are and /contact need no rule: Netlify
+# already serves who-we-are.html and contact.html at those paths.
+[[redirects]]
+  from = "/equipment"
+  to = "/catalog.html"
+  status = 301
+
+[[redirects]]
+  from = "/gallery"
+  to = "/catalog.html"
+  status = 301
